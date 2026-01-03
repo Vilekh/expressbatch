@@ -1,0 +1,22 @@
+URL : http://localhost:8081 /login/p2/p3 
+		s1                s2
+
+
+URL+Data : http://localhost:8081 /login/p2/p3 
+                    s1                 s2	
+   ?username=admin&password=admin123
+		  s3
+
+s1 : domain
+s2 : url path
+s3 : url data (query string)
+
+req.url : s2+s3
+
+Note : URL routing must be done as per url path
+
+
+
+
+
+
